@@ -528,6 +528,9 @@ public class LineageDatabaseHelper extends SQLiteOpenHelper{
             loadIntegerSetting(stmt, LineageSettings.System.BATTERY_LIGHT_BRIGHTNESS_LEVEL_ZEN,
                     R.integer.def_battery_brightness_level_zen);
 
+            loadBooleanSetting(stmt, LineageSettings.System.BATTERY_LIGHT_FULL_CHARGE_DISABLED,
+                    R.bool.def_battery_light_full_charge_disabled);
+
             loadIntegerSetting(stmt, LineageSettings.System.NOTIFICATION_LIGHT_BRIGHTNESS_LEVEL,
                     R.integer.def_notification_brightness_level);
 

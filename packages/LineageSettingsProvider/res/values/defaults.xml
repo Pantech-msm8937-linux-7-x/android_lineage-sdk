@@ -45,6 +45,9 @@
          when Do Not Disturb is active -->
     <integer name="def_battery_brightness_level_zen">255</integer>
 
+    <!-- Default value for turning the battery light off once fully charged -->
+    <bool name="def_battery_light_full_charge_disabled">true</bool>
+
     <!-- Default value for the notification LEDs brightness
          on devices equiped with configurable LED controller -->
     <integer name="def_notification_brightness_level">255</integer>
