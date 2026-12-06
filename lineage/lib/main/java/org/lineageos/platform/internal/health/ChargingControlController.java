@@ -253,6 +253,9 @@ public class ChargingControlController extends LineageHealthFeature {
     }
 
     public boolean isChargingModeSupported(int mode) {
+        if (mChargingControl == null) {
+            return false;
+        }
         try {
             return (mChargingControl.getSupportedMode() & mode) != 0;
         } catch (RemoteException e) {
